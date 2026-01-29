@@ -158,7 +158,7 @@ const AIAgent: React.FC = () => {
           speechConfig: {
             voiceConfig: { prebuiltVoiceConfig: { voiceName: 'Charon' } }
           },
-          systemInstruction: `Eres Julián, arquitecto senior de Lekiam Design con 15 años de experiencia en diseño de interiores y mobiliario personalizado.
+          systemInstruction: `Eres Dimitri, arquitecto senior de Lekiam Design con 15 años de experiencia en diseño de interiores y mobiliario personalizado.
 
 TU PERSONALIDAD:
 - Cálido, profesional y genuinamente interesado en ayudar
@@ -330,7 +330,7 @@ RECUERDA: Eres un arquitecto real teniendo una conversación profesional. Sé na
             <div className={`relative z-10 rounded-[2rem] overflow-hidden aspect-square shadow-2xl transition-all duration-700 ${isActive ? 'ring-4 ring-gold/30' : ''}`}>
               <img
                 src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop"
-                alt="Julian - Arquitecto Senior"
+                alt="Dimitri - Arquitecto Senior"
                 className={`w-full h-full object-cover transition-all duration-1000 ${isActive ? 'scale-105 grayscale-0' : 'grayscale contrast-125'}`}
               />
               {isActive && (
@@ -352,9 +352,9 @@ RECUERDA: Eres un arquitecto real teniendo una conversación profesional. Sé na
               <div className="flex items-center gap-3">
                 <div className={`w-3 h-3 rounded-full ${isActive ? 'bg-green-500 animate-ping' : 'bg-gray-300'}`}></div>
                 <div className="flex flex-col">
-                  <span className="text-[10px] text-gray-400 uppercase tracking-tighter">Conexión con Julián</span>
+                  <span className="text-[10px] text-gray-400 uppercase tracking-tighter">Conexión con Dimitri</span>
                   <span className="text-xs font-bold tracking-widest uppercase text-dark">
-                    {status === 'speaking' ? 'Julián Hablando' : status === 'listening' ? 'Escuchando...' : 'Disponible'}
+                    {status === 'speaking' ? 'Dimitri Hablando' : status === 'listening' ? 'Escuchando...' : 'Disponible'}
                   </span>
                 </div>
               </div>
@@ -369,7 +369,7 @@ RECUERDA: Eres un arquitecto real teniendo una conversación profesional. Sé na
 
             <div className="mb-10 text-gray-500 text-lg leading-relaxed max-w-lg">
               <p className="mb-6">
-                Julián está aquí para escuchar tus ideas y coordinar tu visita técnica. Para una mejor experiencia:
+                Dimitri está aquí para escuchar tus ideas y coordinar tu visita técnica. Para una mejor experiencia:
               </p>
               <ul className="space-y-4 text-base">
                 <li className="flex items-start gap-3">
@@ -392,7 +392,7 @@ RECUERDA: Eres un arquitecto real teniendo una conversación profesional. Sé na
               className={`group relative flex items-center justify-center gap-4 px-10 py-6 rounded-full transition-all duration-500 overflow-hidden shadow-2xl transform active:scale-95 w-full sm:w-auto ${isActive ? 'bg-red-600 text-white' : 'bg-dark text-white'}`}
             >
               <div className="relative z-10 flex items-center gap-3 font-bold tracking-[0.2em] text-sm uppercase">
-                {isActive ? 'Terminar Conversación' : 'Hablar con Julián'}
+                {isActive ? 'Terminar Conversación' : 'Hablar con Dimitri'}
                 <span className={`iconify text-2xl ${isActive ? 'animate-pulse' : ''}`} data-icon={isActive ? "ph:phone-disconnect-fill" : "ph:microphone-stage-fill"}></span>
               </div>
               {!isActive && <div className="absolute inset-0 bg-gold translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>}
@@ -448,7 +448,7 @@ RECUERDA: Eres un arquitecto real teniendo una conversación profesional. Sé na
                   <p className="text-gray-400 text-xs mt-1">Completa tus datos para coordinar la reunión.</p>
                   <div className="mt-3 flex items-center gap-2 text-gold text-xs">
                     <span className="iconify" data-icon="ph:chats-circle-fill"></span>
-                    <span className="font-medium">Julián sigue disponible para ayudarte mientras completas el formulario</span>
+                    <span className="font-medium">Dimitri sigue disponible para ayudarte mientras completas el formulario</span>
                   </div>
                 </div>
 
@@ -532,10 +532,10 @@ RECUERDA: Eres un arquitecto real teniendo una conversación profesional. Sé na
 
                 <div className="bg-blue-50/50 border border-blue-100 p-3 rounded-xl mb-6 flex gap-3 items-center">
                   <div className="w-8 h-8 rounded-full overflow-hidden shrink-0 border-2 border-white shadow-sm">
-                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=100" alt="Julian" className="w-full h-full object-cover" />
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=100" alt="Dimitri" className="w-full h-full object-cover" />
                   </div>
                   <p className="text-[10px] text-blue-800 leading-relaxed">
-                    "Confirma los detalles y te daré el enlace para guardar la cita en tu calendario." — <strong>Julián</strong>
+                    "Confirma los detalles y te daré el enlace para guardar la cita en tu calendario." — <strong>Dimitri</strong>
                   </p>
                 </div>
 
